@@ -1,10 +1,10 @@
+![My GitHub Game](game.gif)
+
 <div align="center">
     <h1>Olá 👋</h1>
 </div>
 
-Meu nome é Davi Gomes Florencio, sou Técnico em Informática pela EEEP Capelão Frei Orlando e Bacharel em Ciência da Computação pela Universidade Federal do Ceará (Campus Quixadá).
-
-Desenvolvedor Mobile Pleno com 5+ anos de experiência na criação, modernização e arquitetura de apps Android nativos, Wearables, iOS e multiplataforma (Kotlin, Jetpack Compose, Kotlin Multiplatform, Java e Flutter/Dart) em larga escala. Aplico MVVM, MVI, Clean Architecture, SOLID e Clean Code, com foco em qualidade (+80% de cobertura de testes), segurança (mTLS/certificate pinning), metodologias ágeis, CI/CD e uso de IA para acelerar entregas. Também tenho vivência em Back-End (Java Spring Boot, WebFlux, Scala, Python), Kafka, Docker/Kubernetes, análise de sinais fisiológicos (NeuroKit) e Teoria dos Grafos.
+Meu nome é Davi Gomes Florencio,sou desenvolvedor Mobile Pleno com 5+ anos de experiência na criação, modernização e arquitetura de apps Android nativos, Wearables, iOS e multiplataforma (Kotlin, Jetpack Compose, Kotlin Multiplatform, Java e Flutter/Dart) em larga escala. Aplico MVVM, MVI, Clean Architecture, SOLID e Clean Code, com foco em qualidade (+80% de cobertura de testes), segurança (mTLS/certificate pinning), metodologias ágeis, CI/CD e uso de IA para acelerar entregas. Também tenho vivência em Back-End (Java Spring Boot, WebFlux, Scala, Python), Kafka, Docker/Kubernetes, análise de sinais fisiológicos (NeuroKit) e Teoria dos Grafos.
 
 ## 💼 Experiência
 
@@ -17,14 +17,12 @@ Desenvolvedor Mobile Pleno com 5+ anos de experiência na criação, modernizaç
 
 ## 📊 Seja muito bem vindo(a) ao meu GitHub!
 
-![My GitHub Game](game.gif)
-
 <div align="center">
 
 <table>
 <tr>
 <td>
-<a><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davigomesflorencio&theme=tokyonight" /></a>
+<a><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davigomesflorencio&theme=github_dark" /></a>
 <!-- <a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?user_id=20430111&period=all_times" target="_blank" style="display: block" align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=20430111&period=all_times&image_size=auto&color_scheme=dark" width="500" height="auto">
@@ -33,10 +31,17 @@ Desenvolvedor Mobile Pleno com 5+ anos de experiência na criação, modernizaç
 </a> -->
 </td>
 <td>
-<a><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davigomesflorencio&theme=tokyonight" /></a>
+<a><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davigomesflorencio&theme=github_dark" /></a>
 </td>
 </tr>
-
+<tr>
+<td>
+<a href="https://github.com/davigomesflorencio"><img alt="Linguagens Mais Usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=davigomesflorencio&layout=compact&theme=dark&bg_color=0D1117&title_color=00bfbf&hide_border=true" /></a>
+</td>
+<td>
+<a href="https://github.com/davigomesflorencio"><img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=davigomesflorencio&theme=dark&background=0D1117&ring=40c463&fire=40c463&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=40c463&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true" /></a>
+</td>
+</tr>
 </table>
 
 </div>
@@ -85,30 +90,6 @@ Desenvolvedor Mobile Pleno com 5+ anos de experiência na criação, modernizaç
   </td>
 </tr>
 </table>
-
-## Tecnologias que tenho conhecimento
-
-<div>
-  <img src="https://skillicons.dev/icons?i=javascript" height="40" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" />
-   <img src="https://skillicons.dev/icons?i=typescript" height="40" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" />
-  <img src="https://skillicons.dev/icons?i=markdown" height="40" />
-  <img src="https://skillicons.dev/icons?i=angular" height="40" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="40" />
-  <img src="https://skillicons.dev/icons?i=jquery" height="40" />
-  <img src="https://skillicons.dev/icons?i=arduino" height="40" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" />
-  <img src="https://skillicons.dev/icons?i=styledcomponents" height="40" />
-  <img src="https://skillicons.dev/icons?i=sentry" height="40" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" />
- 
-</div>
 
 ## Como chegar até mim?
 
