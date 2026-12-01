@@ -91,18 +91,17 @@ Meu nome é Davi Gomes Florencio,sou desenvolvedor Mobile Pleno com 5+ anos de e
 </tr>
 </table>
 
-## Como chegar até mim?
+<div align="center">
 
-<div style="display: flex; justify-content: start;">
+<img src="https://readme-typing-svg.demolab.com?font=Cal+Sans&weight=600&size=32&pause=1000&color=00BFBF&center=true&vCenter=true&width=450&height=60&lines=Como+chegar+at%C3%A9+mim%3F" alt="Como chegar até mim?" />
 
-<!-- <a href="davigomesflorencio@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> -->
-
-<p align="left">
-  <a href="https://mail.google.com/mail/u/INBOX@EMAIL.COM/#all/davigomesflorencio@gmail.com" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
+<p align="center">
+  <a href="mailto:davigomesflorencio@gmail.com" title="Gmail">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="45" alt="Gmail"/></a>
   <a href="https://linkedin.com/in/davi-g-883b7a12a" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/github/followers/davigomesflorencio?label=follow&style=social" alt="Github"/></a>
+  <img src="https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" height="45" alt="LinkedIn"/></a>
+  <a href="https://github.com/davigomesflorencio?tab=followers" title="GitHub">
+  <img src="https://img.shields.io/github/followers/davigomesflorencio?label=follow&style=for-the-badge&logo=github" height="45" alt="GitHub"/></a>
 </p>
 
 </div>
