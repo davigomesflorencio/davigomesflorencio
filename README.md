@@ -6,6 +6,45 @@
 
 Meu nome é Davi Gomes Florencio,sou desenvolvedor Mobile Pleno com 5+ anos de experiência na criação, modernização e arquitetura de apps Android nativos, Wearables, iOS e multiplataforma (Kotlin, Jetpack Compose, Kotlin Multiplatform, Java e Flutter/Dart) em larga escala. Aplico MVVM, MVI, Clean Architecture, SOLID e Clean Code, com foco em qualidade (+80% de cobertura de testes), segurança (mTLS/certificate pinning), metodologias ágeis, CI/CD e uso de IA para acelerar entregas. Também tenho vivência em Back-End (Java Spring Boot, WebFlux, Scala, Python), Kafka, Docker/Kubernetes, análise de sinais fisiológicos (NeuroKit) e Teoria dos Grafos.
 
+
+## Stack Principal
+
+### Mobile
+
+<div>
+  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" />
+  <img src="https://skillicons.dev/icons?i=kotlin" height="40" />
+  <img src="https://skillicons.dev/icons?i=ktor" height="40" />
+  <img src="https://skillicons.dev/icons?i=flutter" height="40" />
+  <img src="https://skillicons.dev/icons?i=apple" height="40" />
+  <img src="https://skillicons.dev/icons?i=java" height="40" />
+  <img src="https://skillicons.dev/icons?i=dart" height="40" />
+  <img src="https://skillicons.dev/icons?i=swift" height="40" />
+  <img src="https://skillicons.dev/icons?i=firebase" height="40" />
+  <img src="https://skillicons.dev/icons?i=gradle" height="40" />
+</div>
+
+### Back-end
+
+<div>
+  <img src="https://skillicons.dev/icons?i=kotlin" height="40" />
+  <img src="https://skillicons.dev/icons?i=java" height="40" />
+  <img src="https://skillicons.dev/icons?i=spring" height="40" />
+  <img src="https://skillicons.dev/icons?i=python" height="40" />
+  <img src="https://skillicons.dev/icons?i=typescript" height="40" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" />
+  <img src="https://skillicons.dev/icons?i=postman" height="40" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" />
+  <img src="https://skillicons.dev/icons?i=mongo" height="40" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="40" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" />
+  <img src="https://skillicons.dev/icons?i=jenkins" height="40" />
+  <img src="https://skillicons.dev/icons?i=kafka" height="40" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="40" />
+  <img src="https://skillicons.dev/icons?i=gitlab" height="40" />
+</div>
+
 ## 💼 Experiência
 
 - **Desenvolvedor Mobile Android — FCamara (Casas Bahia)** · mar/2026 – atual: migração de RxJava para Coroutines/Flow (+500 arquivos), interoperabilidade XML/Compose, modularização (−40k linhas legadas), migração para Android API 37, testFixtures/Koin, certificate pinning e mTLS.
@@ -21,75 +60,16 @@ Meu nome é Davi Gomes Florencio,sou desenvolvedor Mobile Pleno com 5+ anos de e
 
 <table>
 <tr>
-<td>
-<a><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davigomesflorencio&theme=github_dark" /></a>
-<!-- <a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?user_id=20430111&period=all_times" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=20430111&period=all_times&image_size=auto&color_scheme=dark" width="500" height="auto">
-    <img alt="Contribution Time Distribution of @davigomesflorencio" src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=20430111&period=all_times&image_size=auto&color_scheme=dark" width="500" height="auto">
-  </picture>
-</a> -->
-</td>
-<td>
-<a><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davigomesflorencio&theme=github_dark" /></a>
-</td>
+<td><img src="https://github-readme-stats.vercel.app/api?username=davigomesflorencio&hide_title=false&hide_rank=false&show_icons=true&count_private=true&disable_animations=false&theme=aura&locale=en&hide_border=false&order=1" /></td>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davigomesflorencio&theme=github_dark" /></td>
 </tr>
 <tr>
-<td>
-<a href="https://github.com/davigomesflorencio"><img alt="Linguagens Mais Usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=davigomesflorencio&layout=compact&theme=dark&bg_color=0D1117&title_color=00bfbf&hide_border=true" /></a>
-</td>
-<td>
-<a href="https://github.com/davigomesflorencio"><img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=davigomesflorencio&theme=dark&background=0D1117&ring=40c463&fire=40c463&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=40c463&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true" /></a>
-</td>
+<td><a href="https://github.com/davigomesflorencio"><img alt="Linguagens Mais Usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=davigomesflorencio&layout=compact&theme=dark&bg_color=0D1117&title_color=00bfbf&hide_border=true" /></a></td>
+<td><a href="https://github.com/davigomesflorencio"><img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=davigomesflorencio&theme=dark&background=0D1117&ring=40c463&fire=40c463&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=40c463&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true" /></a></td>
 </tr>
 </table>
 
 </div>
-
-<!-- [![Davi Gomes Florencio Contribution](https://github-readme-activity-graph.cyclic.app/graph?username=davigomesflorencio&theme=dracula)](https://github.com/davigomesflorencio/davigomesflorencio) -->
-
-## Stack Principal
-
-<table>
-<tr>
-  <td>
- <h3> Mobile</h3>
-<div>
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" />
-  <img src="https://skillicons.dev/icons?i=kotlin" height="40" />
-  <img src="https://skillicons.dev/icons?i=ktor" height="40" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="40" />
-  <img src="https://skillicons.dev/icons?i=apple" height="40" />
-   <img src="https://skillicons.dev/icons?i=java" height="40" />
-  <img src="https://skillicons.dev/icons?i=dart" height="40" />
-  <img src="https://skillicons.dev/icons?i=swift" height="40" />
-   <img src="https://skillicons.dev/icons?i=firebase" height="40" />
-  <img src="https://skillicons.dev/icons?i=gradle" height="40" />
-</div>
-  </td>
-  <td>
-  <h3> Back-end</h3>
-<div>
-  <img src="https://skillicons.dev/icons?i=kotlin" height="40" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" />
-  <img src="https://skillicons.dev/icons?i=spring" height="40" />
-  <img src="https://skillicons.dev/icons?i=python" height="40" />
-  <img src="https://skillicons.dev/icons?i=typescript" height="40" />
-   <img src="https://skillicons.dev/icons?i=nodejs" height="40" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" />
-  <img src="https://skillicons.dev/icons?i=mongo" height="40" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" />
-  <img src="https://skillicons.dev/icons?i=jenkins" height="40" />
-  <img src="https://skillicons.dev/icons?i=kafka" height="40" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" />
-  <img src="https://skillicons.dev/icons?i=githubactions" height="40" />
-  <img src="https://skillicons.dev/icons?i=gitlab" height="40" />
-</div>
-  </td>
-</tr>
-</table>
 
 <div align="center">
 
